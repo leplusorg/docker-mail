@@ -20,7 +20,7 @@ RUN apk upgrade --no-cache \
     aspell-ru=0.99_p7-r2 \
     aspell-uk=1.4.0-r3 \
     coreutils=9.11-r3 \
-    curl=8.23.0-r0 \
+    curl=8.24.0-r0 \
     git=2.56.1-r0 \
     mailutils=3.21-r1 \
     mutt=2.4.3-r0 \
