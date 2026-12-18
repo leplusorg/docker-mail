@@ -27,7 +27,7 @@ RUN apk upgrade --no-cache \
     neomutt=20260616-r0 \
     notmuch=0.40-r2 \
     pipx=1.18.16-r0 \
-    py3-pip=26.1.2-r1 \
+    py3-pip=26.2.1-r1 \
     python3=3.14.11-r0 \
     && apk cache --no-cache clean \
     && rm -rf /var/cache/apk/*
