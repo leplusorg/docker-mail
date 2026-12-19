@@ -1,6 +1,8 @@
 # Mailbox
 
-Multi-platform Docker container with utilities to process Mailbox files and Maildir directories (`mail`, `mail-parser`, `mutt`...).
+Multi-platform Docker image and GitHub Action with utilities to process emails, Mailbox files and Maildir directories (`mail`, `mail-parser`, `mutt`, `neomutt`...).
+
+Use it as a [GitHub Action](#use-as-a-github-action) or as a [Docker image](https://hub.docker.com/r/leplusorg/mail).
 
 [![Dockerfile](https://img.shields.io/badge/GitHub-Dockerfile-blue)](mail/Dockerfile)
 [![Docker Build](https://github.com/leplusorg/docker-mail/actions/workflows/docker-build-push.yml/badge.svg?branch=main)](https://github.com/leplusorg/docker-mail/actions?query=workflow:"Docker"+branch:main)
