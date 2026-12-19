@@ -5,6 +5,7 @@ Multi-platform Docker image and GitHub Action with utilities to process emails, 
 Use it as a [GitHub Action](#use-as-a-github-action) or as a [Docker image](https://hub.docker.com/r/leplusorg/mail).
 
 [![Dockerfile](https://img.shields.io/badge/GitHub-Dockerfile-blue)](mail/Dockerfile)
+[![GitHub Marketplace](https://img.shields.io/badge/GitHub-Marketplace-blue)](https://github.com/marketplace/actions/mailbox-tools)
 [![Docker Build](https://github.com/leplusorg/docker-mail/actions/workflows/docker-build-push.yml/badge.svg?branch=main)](https://github.com/leplusorg/docker-mail/actions?query=workflow:"Docker"+branch:main)
 [![Action Test](https://github.com/leplusorg/docker-mail/actions/workflows/action-test.yml/badge.svg?branch=main)](https://github.com/leplusorg/docker-mail/actions?query=workflow:"Action%20Test"+branch:main)
 [![Docker Stars](https://img.shields.io/docker/stars/leplusorg/mail)](https://hub.docker.com/r/leplusorg/mail)
@@ -56,7 +57,7 @@ jobs:
           # could read it from the mounted workspace.
           persist-credentials: false
       - name: Extract the subject of an email
-        uses: leplusorg/docker-mail@v3.25.0
+        uses: leplusorg/docker-mail@57cd125f0d76ac2e8e2429da6efe75c4812a3a38 # v3.25.0
         with:
           args: mail-parser -f input.eml -u > output.txt
 ```
@@ -77,7 +78,7 @@ its output, enable it explicitly:
 
 ```yaml
 - name: Extract the subject of an email
-  uses: leplusorg/docker-mail@v3.25.0
+  uses: leplusorg/docker-mail@57cd125f0d76ac2e8e2429da6efe75c4812a3a38 # v3.25.0
   with:
     network: default
     args: mail-parser -f input.eml -u > output.txt
@@ -105,10 +106,11 @@ The action runs the `leplusorg/mail` image matching the release you pin it to:
 reads the version from its own code (the base image version in
 [`mail/Dockerfile`](mail/Dockerfile), which is also what names each release),
 so pinning to the release's full commit SHA works the same way and is the
-safest option, since a SHA cannot be moved like a tag can:
+safest option, since a SHA cannot be moved like a tag can. That is the form the
+examples above use:
 
 ```yaml
-- uses: leplusorg/docker-mail@<full commit SHA of the release> # v3.25.0
+- uses: leplusorg/docker-mail@57cd125f0d76ac2e8e2429da6efe75c4812a3a38 # v3.25.0
 ```
 
 Because the image version, the GitHub release and the Git tag are always the
