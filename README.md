@@ -57,7 +57,7 @@ jobs:
           # could read it from the mounted workspace.
           persist-credentials: false
       - name: Extract the subject of an email
-        uses: leplusorg/docker-mail@v3.25.0
+        uses: leplusorg/docker-mail@57cd125f0d76ac2e8e2429da6efe75c4812a3a38 # v3.25.0
         with:
           args: mail-parser -f input.eml -u > output.txt
 ```
@@ -78,7 +78,7 @@ its output, enable it explicitly:
 
 ```yaml
 - name: Extract the subject of an email
-  uses: leplusorg/docker-mail@v3.25.0
+  uses: leplusorg/docker-mail@57cd125f0d76ac2e8e2429da6efe75c4812a3a38 # v3.25.0
   with:
     network: default
     args: mail-parser -f input.eml -u > output.txt
@@ -106,10 +106,11 @@ The action runs the `leplusorg/mail` image matching the release you pin it to:
 reads the version from its own code (the base image version in
 [`mail/Dockerfile`](mail/Dockerfile), which is also what names each release),
 so pinning to the release's full commit SHA works the same way and is the
-safest option, since a SHA cannot be moved like a tag can:
+safest option, since a SHA cannot be moved like a tag can. That is the form the
+examples above use:
 
 ```yaml
-- uses: leplusorg/docker-mail@<full commit SHA of the release> # v3.25.0
+- uses: leplusorg/docker-mail@57cd125f0d76ac2e8e2429da6efe75c4812a3a38 # v3.25.0
 ```
 
 Because the image version, the GitHub release and the Git tag are always the
