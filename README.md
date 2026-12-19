@@ -207,7 +207,7 @@ cosign verify leplusorg/mail --certificate-identity-regexp 'https://github\.com/
 The output should look something like this:
 
 ```text
-Verification for index.docker.io/leplusorg/xml:main --
+Verification for index.docker.io/leplusorg/mail:latest --
 The following checks were performed on each of these signatures:
   - The cosign claims were validated
   - Existence of the claims in the transparency log was verified offline
